@@ -1,14 +1,14 @@
 import readlinesync = require("readline-sync");
+import { Estojo } from "./model/Estojo";
 
 export function main(){
 
     let opcao: number;
     let continua = true
 
+ 
 
-    while(continua){
-
-    
+    while(continua){   
 
     console.log('\n******************************************\n',
         '        PAPELARIA GENERATION',
@@ -41,6 +41,8 @@ export function main(){
 
         case 2:
             console.log('\n----- CARRINHO DE COMPRAS -----\n');
+
+            console.log('\nDesjesa renover algo do carrinho?: ')
             keyPress();
             break;
 
